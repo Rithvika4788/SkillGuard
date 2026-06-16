@@ -98,11 +98,15 @@ Google Gemini API
 ---
 
 ## Ouput Screenshots
+
 Login Page:
+
 <img width="233" height="121" alt="image" src="https://github.com/user-attachments/assets/8c6d262c-472b-495a-a47a-ae44a5f813b8" />
 
 Dashboard:
+
 <img width="593" height="322" alt="image" src="https://github.com/user-attachments/assets/57fab176-c2c6-426b-b1b5-2149f695180e" />
+
 <img width="537" height="296" alt="image" src="https://github.com/user-attachments/assets/a8b0d9a8-f9ff-4bbe-b3b5-ea36656ce0fe" />
 
 ## Technologies Used
